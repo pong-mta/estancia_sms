@@ -15,7 +15,7 @@ class DefaultUserSeeder extends Seeder
             ['email' => 'admin@estancia.website'],
             [
                 'name' => 'SMS Administrator',
-                'password' => Hash::make('jokerpong006'),
+                'password' => Hash::make('estancia2026'),
                 'email_verified_at' => now(),
                 'api_key' => Str::random(64),
             ]
